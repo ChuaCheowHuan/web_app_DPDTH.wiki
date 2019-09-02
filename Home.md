@@ -1,3 +1,5 @@
+Welcome to the web_app_DPDTH wiki!
+
 **What is this repository about?**
 
 This repository serves as a demo setup illustrating the basic workflow of
