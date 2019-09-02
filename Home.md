@@ -414,7 +414,8 @@ web: gunicorn airline.wsgi
 
 **The deployed web app**
 
-With the above files in place, push to Github & Travis will start testing. After all tests passed, deployment starts. If there isn't any failures, the web app will be running on 
+With the above files in place, push to Github & Travis will start testing. After all tests passed, deployment starts. If there isn't any failures, the web app will be running on:
+ 
 [https://webapp-dpdth.herokuapp.com](https://webapp-dpdth.herokuapp.com)
 
 This [link](https://webapp-dpdth.herokuapp.com/admin) brings you to the admin
