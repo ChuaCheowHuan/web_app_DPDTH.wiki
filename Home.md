@@ -249,7 +249,7 @@ CMD gunicorn airline.wsgi:application --bind 0.0.0.0:$PORT
 
 **docker-compose.yml**
 
-This contains the instructions on how to run a Docker containers which is an
+This contains the instructions on how to run a Docker container which is an
 instance of a Docker image.
 
 Notice the ```sleep``` delay introduced in the 2 ```command:``` sections.
